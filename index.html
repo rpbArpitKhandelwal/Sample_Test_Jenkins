@@ -1,93 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Simple Site — Welcome</title>
-  <style>
-    :root{--bg:#f6f8fb;--card:#ffffff;--text:#17202a;--muted:#55626a;--accent:#1f74ff}
-    *{box-sizing:border-box}
-    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:var(--text);background:var(--bg)}
-    .wrap{max-width:980px;margin:32px auto;padding:20px}
-    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
-    .brand{display:flex;align-items:center;gap:12px}
-    .logo{width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#8ab4ff);display:inline-block}
-    h1{font-size:20px;margin:0}
-    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:14px}
-    .hero{background:var(--card);padding:28px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.06);margin-top:18px}
-    .lead{font-size:16px;color:var(--muted);margin:10px 0 18px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-    .card{background:linear-gradient(180deg,#fff,#fbfdff);padding:16px;border-radius:8px;border:1px solid rgba(10,20,40,0.04)}
-    footer{margin-top:20px;color:var(--muted);font-size:13px;text-align:center}
-    .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
-    @media (max-width:520px){header{flex-direction:column;align-items:flex-start}nav{margin-top:8px}}
-  </style>
+ 
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="brand" aria-label="Site brand">
-        <span class="logo" role="img" aria-hidden="true"></span>
-        <div>
-          <h1>Simple Site</h1>
-          <div style="font-size:13px;color:var(--muted)">A minimal static page</div>
-        </div>
-      </div>
-
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#features">Features</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main class="hero" role="main">
-      <h2>Welcome — This is a simple website</h2>
-      <p class="lead">Replace your Apache default page with this clean, responsive single-file site. It’s ready to use and easy to customize.</p>
-
-      <div class="grid" id="features" aria-label="features">
-        <div class="card">
-          <strong>Static & Fast</strong>
-          <p style="margin:8px 0;color:var(--muted)">No server-side code required — just drop the file in /var/www/html/.</p>
-        </div>
-        <div class="card">
-          <strong>Mobile Friendly</strong>
-          <p style="margin:8px 0;color:var(--muted)">Responsive layout that works well on phones and desktops.</p>
-        </div>
-        <div class="card">
-          <strong>Easy to Edit</strong>
-          <p style="margin:8px 0;color:var(--muted)">Open the file in any text editor to change text, colors, or structure.</p>
-        </div>
-        <div class="card">
-          <strong>Accessible</strong>
-          <p style="margin:8px 0;color:var(--muted)">Semantic HTML and clear contrast for improved accessibility.</p>
-        </div>
-      </div>
-
-      <p style="margin-top:18px">
-        <a class="btn" href="#contact">Get in touch</a>
-      </p>
-    </main>
-
-    <section id="about" style="margin-top:18px">
-      <h3>About this file</h3>
-      <p style="color:var(--muted)">Recommended file path: /var/www/html/index.html — owner: www-data:www-data — permissions: 0644.</p>
-    </section>
-
-    <section id="contact" style="margin-top:14px">
-      <h3>Contact</h3>
-      <p style="color:var(--muted)">This is a static example. Replace the email or add a contact form as needed.</p>
-      <address style="color:var(--muted)">Deployed from: rpbArpitKhandelwal/Sample_Test_Jenkins</address>
-    </section>
-
-    <footer>
-      &copy; <span id="year"></span> Simple Site — Built for quick deployment
-    </footer>
-  </div>
-
-  <script>
-    // Small runtime touches (client-side only)
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <h1>Hello World</h1>
 </body>
 </html>
